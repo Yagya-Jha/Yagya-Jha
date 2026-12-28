@@ -5,8 +5,8 @@
 ai-ml // data science // gamedev
 
 → patent filed at 17<br>
-→ rank 50 · MIT Informatics Tournament<br>
 → interviewed on national television twice<br>
-→ building full-stack apps
+→ rank 50 · MIT Informatics Tournament<br>
+→ building across full-stack, AI & Data<br>
 
 </samp>
